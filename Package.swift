@@ -4,12 +4,12 @@ import PackageDescription
 
 let package = Package(
     name: "TPInAppReceipt",
-	platforms: [.macOS(.v10_13),
-				.iOS(.v12),
-				.tvOS(.v12),
-                .watchOS("6.2"),
+	platforms: [.macOS(.v12),
+				.iOS(.v15),
+				.tvOS(.v15),
+                .watchOS("9.0"),
                 .visionOS(.v1),
-                .macCatalyst(.v13)],
+                .macCatalyst(.v15)],
 	
     products: [
         .library(name: "TPInAppReceipt", targets: ["TPInAppReceipt"]),

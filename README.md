@@ -66,7 +66,7 @@ swift package update
 
 ### Requirements
 
-- iOS 12.0+ / OSX 10.13+
+- iOS 15.0+ / macOS 12.0+
 - Swift 5.9+
 
 Usage
